@@ -387,7 +387,7 @@ Unity 版の Smart Perception Pro と同じ機能・同じ既定値です。違�
 
 無料版の Smart Perception Lite（視覚・警戒度・イベントだけ）もあります。Lite で作ったレベルと Blueprint は、Pro に替えても設定とイベントのつながりがそのまま残ります（同じプラグイン名・クラス名・設定の名前）。
 
-https://www.fab.com/listings/394b12a0-78f8-470e-bcc5-0218e851a571
+https://www.fab.com/listings/85db7950-4e68-4fd7-a9a1-9a210033d7d3
 
 **すでに Lite を入れている場合は、Pro を入れる前に必ず Lite を削除してください**（エディタを閉じて、プロジェクトの `Plugins/LogicDevSmartPerception/` に置いた場合はそのフォルダを、エンジンに入れた場合はエンジンの側の Lite を削除）。2つの版は同じプラグイン名（`LogicDevSmartPerception`）・同じクラス名を使うため、両方があるとプラグインがぶつかり、上から重ねると Lite のファイルが残ることがあります。Lite のプラグインの中のファイル（デモのレベルなど）を編集している場合は、先にバックアップを取ってください。
 
@@ -395,4 +395,4 @@ https://www.fab.com/listings/394b12a0-78f8-470e-bcc5-0218e851a571
 
 もしこのアセットが役に立ちましたら、ぜひ Fab の商品ページでレビューを書いて応援していただけると開発の励みになります！
 
-https://www.fab.com/listings/ab734007-2ae6-4937-927d-8da8e1eb9e2f
+https://www.fab.com/listings/60776777-2d16-4601-8439-f6103b78f6ff

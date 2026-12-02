@@ -235,7 +235,7 @@ Smart Perception Pro has everything in Lite (the same plugin name, classes, sett
 - **Debug display and tuning panel** - The view, meters, noises and calls in the game view, and a panel to tune the sensors while playing (development only)
 - **A larger demo** - Chase and search, footsteps and claps, alert calls, two players and a minimap sample
 
-https://www.fab.com/listings/ab734007-2ae6-4937-927d-8da8e1eb9e2f
+https://www.fab.com/listings/60776777-2d16-4601-8439-f6103b78f6ff
 
 **Moving from Lite to Pro**: close the editor and remove Lite before you add Pro (if it is in your project's `Plugins/LogicDevSmartPerception/` folder, delete that folder; if it is installed in the engine, remove it from the engine). Both versions use the same plugin name (`LogicDevSmartPerception`) and the same class names, so having both makes the plugins conflict, and copying Pro on top of Lite can leave Lite files behind. If you have edited any files inside the plugin (such as the demo level), back them up first. Levels and Blueprints made with Lite keep their settings and event bindings after the change.
 
@@ -243,4 +243,4 @@ https://www.fab.com/listings/ab734007-2ae6-4937-927d-8da8e1eb9e2f
 
 If you find this asset useful, please consider leaving a review on this product's Fab page - it really helps!
 
-https://www.fab.com/listings/394b12a0-78f8-470e-bcc5-0218e851a571
+https://www.fab.com/listings/85db7950-4e68-4fd7-a9a1-9a210033d7d3

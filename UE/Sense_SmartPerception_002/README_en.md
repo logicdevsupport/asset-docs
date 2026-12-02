@@ -387,7 +387,7 @@ Open the bundled demo level `L_SmartPerception_Demo` (the plugin's `Content/Demo
 
 There is also a free version, Smart Perception Lite (vision, awareness and events only). Levels and Blueprints made with Lite keep their settings and event bindings after you change to Pro (the same plugin name, class names and setting names).
 
-https://www.fab.com/listings/394b12a0-78f8-470e-bcc5-0218e851a571
+https://www.fab.com/listings/85db7950-4e68-4fd7-a9a1-9a210033d7d3
 
 **If Lite is already in your project, remove it before you add Pro** (close the editor; if it is in your project's `Plugins/LogicDevSmartPerception/` folder, delete that folder; if it is installed in the engine, remove it from the engine). Both versions use the same plugin name (`LogicDevSmartPerception`) and the same class names, so having both makes the plugins conflict, and copying Pro on top of Lite can leave Lite files behind. If you have edited any files inside the Lite plugin (such as the demo level), back them up first.
 
@@ -395,4 +395,4 @@ https://www.fab.com/listings/394b12a0-78f8-470e-bcc5-0218e851a571
 
 If you find this asset useful, please consider leaving a review on this product's Fab page - it really helps!
 
-https://www.fab.com/listings/ab734007-2ae6-4937-927d-8da8e1eb9e2f
+https://www.fab.com/listings/60776777-2d16-4601-8439-f6103b78f6ff

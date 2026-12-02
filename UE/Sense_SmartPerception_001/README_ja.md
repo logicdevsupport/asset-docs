@@ -235,7 +235,7 @@ Smart Perception Pro には Lite のすべて（同じプラグイン名・ク�
 - **デバッグ表示と調整パネル** - 視野・メーター・物音・声をゲーム画面に表示し、Play 中にセンサーを調整できます（開発時のみ）
 - **大きなデモ** - 追跡と捜索、足音と拍手、仲間を呼ぶ声、2人のプレイヤー、ミニマップの見本
 
-https://www.fab.com/listings/ab734007-2ae6-4937-927d-8da8e1eb9e2f
+https://www.fab.com/listings/60776777-2d16-4601-8439-f6103b78f6ff
 
 **Lite から Pro に替えるとき**: エディタを閉じて、Pro を入れる前に Lite を削除してください（プロジェクトの `Plugins/LogicDevSmartPerception/` に置いた場合はそのフォルダを、エンジンに入れた場合はエンジンの側の Lite を削除）。2つの版は同じプラグイン名（`LogicDevSmartPerception`）・同じクラス名を使うため、両方があるとプラグインがぶつかり、上から重ねると Lite のファイルが残ることがあります。プラグインの中のファイル（デモのレベルなど）を編集している場合は、先にバックアップを取ってください。Lite で作ったレベルと Blueprint は、入れ替えた後も設定とイベントのつながりがそのまま残ります。
 
@@ -243,4 +243,4 @@ https://www.fab.com/listings/ab734007-2ae6-4937-927d-8da8e1eb9e2f
 
 もしこのアセットが役に立ちましたら、ぜひ Fab の商品ページでレビューを書いて応援していただけると開発の励みになります！
 
-https://www.fab.com/listings/394b12a0-78f8-470e-bcc5-0218e851a571
+https://www.fab.com/listings/85db7950-4e68-4fd7-a9a1-9a210033d7d3
