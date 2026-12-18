@@ -478,6 +478,7 @@ Windows の IL2CPP ビルド（Unity 2022.3）で、物理のステップごと�
 - 音を逆に流せるのは Load Type が Decompress On Load のときだけです
 - 地面の上で眠っていた Rigidbody2D をそこへ戻すと、次の物理のステップで一度起きることがあります（動きはしません）
 - Unity 6 では、Instantiate／Destroy をくり返すとマネージドのヒープが少しずつ増えます（UnityEvent を持つ部品で起きる Unity 側の動きです。RetraceObject は壊した物の控えを作るので増え方が大きくなります）。弾などをたくさん作って壊すときは、プール（SetActive で使い回す）をおすすめします。壊した物はすべて解放されます
+- 巻き戻し中、または元の物のリプレイ中（一時停止中も）に呼んだ Raycast などの物理の問い合わせは、画面に見えている位置の当たり判定に当たります（Time.timeScale が 0 でも同じです）
 - ネットワークには対応していません。Retrace は動いているマシンの上で記録し、戻します
 
 ---
@@ -504,7 +505,10 @@ Pro のデモでは、**H** で記録の通り道、**Tab** で開発用パネ�
 
 ## 動画
 
-- 紹介: https://youtu.be/WQ2q9LIIhZU
+- 導入（セットアップ）: https://youtu.be/YuAUt4_nmUE
+- 紹介動画: https://youtu.be/rEfxRi_GjH0
+- ショート: https://youtu.be/gmqtFXqoPB8
+- Retrace Lite（無料版）: 紹介動画 https://youtu.be/w3XLe4K6aeY ／ ショート https://youtu.be/JNukKeEXA5c
 
 ---
 

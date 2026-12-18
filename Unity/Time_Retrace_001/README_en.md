@@ -213,6 +213,7 @@ Measured with Retrace Pro, which records with the same code, in a Windows IL2CPP
 - Sounds play backward only with Load Type Decompress On Load
 - A Rigidbody2D that was sleeping on the ground, rewound there, may wake once at the next physics step (it does not move)
 - Unity 6: creating and destroying objects with Instantiate / Destroy again and again makes the managed heap grow a little (a Unity behaviour with components that hold UnityEvents). For many bullets and the like, use a pool (SetActive to reuse objects)
+- Raycasts and other physics queries called while rewinding hit the colliders at the positions shown on screen (a Time.timeScale of 0 does not change this)
 - Networking is not included: Retrace records and rewinds on the machine it runs on
 
 ---
@@ -233,7 +234,10 @@ Open `Demo_Retrace_Menu` (`Assets/LogicDevSupport/Retrace/Demo/Scenes/`) and pre
 
 ## Videos
 
-- Overview: https://youtu.be/evgeGbQbSv4
+- Setup guide: https://youtu.be/dYh5scbi_Y4
+- Overview: https://youtu.be/w3XLe4K6aeY
+- Short: https://youtu.be/JNukKeEXA5c
+- Retrace Pro: overview https://youtu.be/rEfxRi_GjH0 / short https://youtu.be/gmqtFXqoPB8
 
 ---
 

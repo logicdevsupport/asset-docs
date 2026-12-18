@@ -212,6 +212,7 @@ RetraceObject はそれぞれ、**MaxDuration** 秒ぶんの記録を（古い�
 - 音を逆に流せるのは Load Type が Decompress On Load のときだけです
 - 地面の上で眠っていた Rigidbody2D をそこへ戻すと、次の物理のステップで一度起きることがあります（動きはしません）
 - Unity 6 では、Instantiate／Destroy をくり返すとマネージドのヒープが少しずつ増えます（UnityEvent を持つ部品で起きる Unity 側の動きです）。弾などをたくさん作って壊すときは、プール（SetActive で使い回す）をおすすめします
+- 巻き戻し中に呼んだ Raycast などの物理の問い合わせは、画面に見えている位置の当たり判定に当たります（Time.timeScale が 0 でも同じです）
 - ネットワークには対応していません。Retrace は動いているマシンの上で記録し、戻します
 
 ---
@@ -232,7 +233,10 @@ RetraceObject はそれぞれ、**MaxDuration** 秒ぶんの記録を（古い�
 
 ## 動画
 
-- 紹介: https://youtu.be/evgeGbQbSv4
+- 導入（セットアップ）: https://youtu.be/dYh5scbi_Y4
+- 紹介動画: https://youtu.be/w3XLe4K6aeY
+- ショート: https://youtu.be/JNukKeEXA5c
+- Retrace Pro: 紹介動画 https://youtu.be/rEfxRi_GjH0 ／ ショート https://youtu.be/gmqtFXqoPB8
 
 ---
 

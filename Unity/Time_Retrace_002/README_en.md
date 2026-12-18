@@ -483,6 +483,7 @@ Recording takes about 1 to 1.5 µs per object per record, and rewinding or repla
 - Sounds play backward only with Load Type Decompress On Load
 - A Rigidbody2D that was sleeping on the ground, rewound there, may wake once at the next physics step (it does not move)
 - Unity 6: creating and destroying objects with Instantiate / Destroy again and again makes the managed heap grow a little (a Unity behaviour with components that hold UnityEvents; RetraceObject keeps copies of destroyed objects, so it grows more). For many bullets and the like, use a pool (SetActive to reuse objects). Destroyed objects are released
+- Raycasts and other physics queries called while rewinding, or while the original objects are replaying (also while paused), hit the colliders at the positions shown on screen (a Time.timeScale of 0 does not change this)
 - Networking is not included: Retrace records and rewinds on the machine it runs on
 
 ---
@@ -509,7 +510,10 @@ In the Pro demos, **H** shows the recorded paths and **Tab** the dev panel (Edit
 
 ## Videos
 
-- Overview: https://youtu.be/WQ2q9LIIhZU
+- Setup guide: https://youtu.be/YuAUt4_nmUE
+- Overview: https://youtu.be/rEfxRi_GjH0
+- Short: https://youtu.be/gmqtFXqoPB8
+- Retrace Lite (free version): overview https://youtu.be/w3XLe4K6aeY / short https://youtu.be/JNukKeEXA5c
 
 ---
 
